@@ -1,0 +1,21 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Deploy packages and archives
+*.zip
+
+# Local env / secrets
+.env
+.env.*
+
+# Cloudflare / Wrangler local state
+.wrangler/
+node_modules/
