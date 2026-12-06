@@ -4,7 +4,7 @@
 
 **A cinematic, multilingual portfolio combining creative design and frontend engineering.**
 
-[**Live Website**](https://akirafukutomi.com) · [**LinkedIn**](https://www.linkedin.com/in/akira-fukutomi/)
+[**Live Website**](https://akirafukutomi.com)
 
 </div>
 
