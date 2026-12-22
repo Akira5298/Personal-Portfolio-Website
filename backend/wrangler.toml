@@ -1,0 +1,25 @@
+name = "akira-cocreate"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# Only /api/* on the site goes to this Worker; everything else stays on the normal site.
+routes = [
+  { pattern = "akirafukutomi.com/api/*", zone_name = "akirafukutomi.com" },
+  { pattern = "www.akirafukutomi.com/api/*", zone_name = "akirafukutomi.com" }
+]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "akira-cocreate"
+database_id = "PASTE-DATABASE-ID-HERE"
+
+[vars]
+# "1" = recorded voices stay private until you approve them. "0" = they go live at once.
+VOICE_REVIEW = "1"
+# Most lights the sky keeps. Past this, the oldest light is removed for each new one.
+MAX_LIGHTS = "200"
+# GitHub account shown in the live stats on the Engineer page.
+GITHUB_USER = "Akira5298"
+
+# Secret (not stored here): wrangler secret put ADMIN_TOKEN
+# Optional secret for the GitHub line: GITHUB_TOKEN (only if GitHub ever limits you)
